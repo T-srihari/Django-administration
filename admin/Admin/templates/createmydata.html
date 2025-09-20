@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1> student form </h1>
+    <form method='POST'>
+        {% csrf_token %}
+        <label for ="first_name">first name :</label>
+        <input type="text" name='first_name'>
+        <label for ="last_name">last name :</label>
+        <input type="text" name='last_name'>
+        <label type ="age">age :</label>
+        <input type="number" name='age'>
+        <label for ="address">address :</label>     
+        <input type="text" name='address'>
+        <label for ="pincode">pincode :</label>     
+        <input type="number" name='pincode'>
+        <label for ="email">email :</label>
+        <input type="email" name='email'>
+        <button type ="submit">submit</button></br>
+        <button type ="delete">delete</button>
+    </form>     
+</body>
+</html>
